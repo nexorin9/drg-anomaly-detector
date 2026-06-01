@@ -1,0 +1,452 @@
+{
+  "version": "1.0",
+  "description": "院内 DRG 分组偏好基线数据 - 每个病组的实际 RW 分布参数",
+  "baseline": [
+    {
+      "drg_code": "AD11",
+      "drg_name": "心力衰竭",
+      "standard_rw": 0.81,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.8505,
+      "hospital_std": 0.12,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移，可能存在轻度套高"
+    },
+    {
+      "drg_code": "AD15",
+      "drg_name": "心律失常及传导障碍",
+      "standard_rw": 0.74,
+      "shift_type": "obvious_positive",
+      "shift_percentage": 15,
+      "hospital_mean": 0.851,
+      "hospital_std": 0.15,
+      "shift_direction": "偏高",
+      "notes": "明显偏移，需关注高套分组风险"
+    },
+    {
+      "drg_code": "AD19",
+      "drg_name": "冠状动脉粥样硬化/血栓性心脏病",
+      "standard_rw": 0.89,
+      "shift_type": "negative",
+      "shift_percentage": -10,
+      "hospital_mean": 0.801,
+      "hospital_std": 0.11,
+      "shift_direction": "偏低",
+      "notes": "负向偏移，可能存在低码高编"
+    },
+    {
+      "drg_code": "AD21",
+      "drg_name": "先天性心脏病",
+      "standard_rw": 1.05,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 1.1025,
+      "hospital_std": 0.18,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AE11",
+      "drg_name": "肺炎",
+      "standard_rw": 0.65,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.6825,
+      "hospital_std": 0.09,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AE13",
+      "drg_name": "急性支气管炎/毛细支气管炎",
+      "standard_rw": 0.48,
+      "shift_type": "negative",
+      "shift_percentage": -10,
+      "hospital_mean": 0.432,
+      "hospital_std": 0.07,
+      "shift_direction": "偏低",
+      "notes": "负向偏移"
+    },
+    {
+      "drg_code": "AE15",
+      "drg_name": "慢性阻塞性肺疾病（COPD）",
+      "standard_rw": 0.78,
+      "shift_type": "obvious_positive",
+      "shift_percentage": 15,
+      "hospital_mean": 0.897,
+      "hospital_std": 0.14,
+      "shift_direction": "偏高",
+      "notes": "明显偏移，COPD 病例需重点关注"
+    },
+    {
+      "drg_code": "AE17",
+      "drg_name": "哮喘",
+      "standard_rw": 0.55,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.5775,
+      "hospital_std": 0.08,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AE19",
+      "drg_name": "呼吸系统肿瘤",
+      "standard_rw": 1.21,
+      "shift_type": "obvious_positive",
+      "shift_percentage": 15,
+      "hospital_mean": 1.3915,
+      "hospital_std": 0.22,
+      "shift_direction": "偏高",
+      "notes": "明显偏移，肿瘤病例高套风险较高"
+    },
+    {
+      "drg_code": "AF11",
+      "drg_name": "胃及十二指肠溃疡",
+      "standard_rw": 0.62,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.651,
+      "hospital_std": 0.10,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AF13",
+      "drg_name": "阑尾疾病",
+      "standard_rw": 0.63,
+      "shift_type": "negative",
+      "shift_percentage": -10,
+      "hospital_mean": 0.567,
+      "hospital_std": 0.09,
+      "shift_direction": "偏低",
+      "notes": "负向偏移"
+    },
+    {
+      "drg_code": "AF15",
+      "drg_name": "腹股沟及腹部疝",
+      "standard_rw": 0.67,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.7035,
+      "hospital_std": 0.10,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AF19",
+      "drg_name": "消化系统恶性肿瘤",
+      "standard_rw": 1.35,
+      "shift_type": "obvious_positive",
+      "shift_percentage": 15,
+      "hospital_mean": 1.5525,
+      "hospital_std": 0.25,
+      "shift_direction": "偏高",
+      "notes": "明显偏移，消化道肿瘤高套高编风险"
+    },
+    {
+      "drg_code": "AF21",
+      "drg_name": "胆石症及胆囊炎",
+      "standard_rw": 0.72,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.756,
+      "hospital_std": 0.11,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AG11",
+      "drg_name": "脑梗死",
+      "standard_rw": 0.92,
+      "shift_type": "obvious_positive",
+      "shift_percentage": 15,
+      "hospital_mean": 1.058,
+      "hospital_std": 0.17,
+      "shift_direction": "偏高",
+      "notes": "明显偏移，脑梗死病例关注度高套"
+    },
+    {
+      "drg_code": "AG13",
+      "drg_name": "脑出血",
+      "standard_rw": 1.18,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 1.239,
+      "hospital_std": 0.20,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AG15",
+      "drg_name": "癫痫",
+      "standard_rw": 0.58,
+      "shift_type": "negative",
+      "shift_percentage": -10,
+      "hospital_mean": 0.522,
+      "hospital_std": 0.08,
+      "shift_direction": "偏低",
+      "notes": "负向偏移"
+    },
+    {
+      "drg_code": "AG19",
+      "drg_name": "神经系统肿瘤",
+      "standard_rw": 1.42,
+      "shift_type": "obvious_positive",
+      "shift_percentage": 15,
+      "hospital_mean": 1.633,
+      "hospital_std": 0.28,
+      "shift_direction": "偏高",
+      "notes": "明显偏移，神经外科肿瘤病例"
+    },
+    {
+      "drg_code": "AH11",
+      "drg_name": "髋/膝关节手术",
+      "standard_rw": 1.21,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 1.2705,
+      "hospital_std": 0.19,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AH15",
+      "drg_name": "脊柱手术",
+      "standard_rw": 1.35,
+      "shift_type": "obvious_positive",
+      "shift_percentage": 15,
+      "hospital_mean": 1.5525,
+      "hospital_std": 0.24,
+      "shift_direction": "偏高",
+      "notes": "明显偏移，骨科高值耗材使用关注"
+    },
+    {
+      "drg_code": "AH19",
+      "drg_name": "骨髓炎",
+      "standard_rw": 1.08,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 1.134,
+      "hospital_std": 0.18,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AI11",
+      "drg_name": "泌尿道结石",
+      "standard_rw": 0.68,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.714,
+      "hospital_std": 0.10,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AI13",
+      "drg_name": "泌尿道感染",
+      "standard_rw": 0.56,
+      "shift_type": "negative",
+      "shift_percentage": -10,
+      "hospital_mean": 0.504,
+      "hospital_std": 0.08,
+      "shift_direction": "偏低",
+      "notes": "负向偏移"
+    },
+    {
+      "drg_code": "AI15",
+      "drg_name": "慢性肾脏疾病",
+      "standard_rw": 1.15,
+      "shift_type": "obvious_positive",
+      "shift_percentage": 15,
+      "hospital_mean": 1.3225,
+      "hospital_std": 0.21,
+      "shift_direction": "偏高",
+      "notes": "明显偏移，肾内科需关注"
+    },
+    {
+      "drg_code": "AI19",
+      "drg_name": "泌尿系统恶性肿瘤",
+      "standard_rw": 1.28,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 1.344,
+      "hospital_std": 0.22,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AJ11",
+      "drg_name": "糖尿病",
+      "standard_rw": 0.72,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.756,
+      "hospital_std": 0.11,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AJ15",
+      "drg_name": "甲状腺疾病",
+      "standard_rw": 0.58,
+      "shift_type": "negative",
+      "shift_percentage": -10,
+      "hospital_mean": 0.522,
+      "hospital_std": 0.08,
+      "shift_direction": "偏低",
+      "notes": "负向偏移"
+    },
+    {
+      "drg_code": "AK11",
+      "drg_name": "病毒性肝炎",
+      "standard_rw": 0.85,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.8925,
+      "hospital_std": 0.13,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AK13",
+      "drg_name": "肝硬化",
+      "standard_rw": 1.12,
+      "shift_type": "obvious_positive",
+      "shift_percentage": 15,
+      "hospital_mean": 1.288,
+      "hospital_std": 0.20,
+      "shift_direction": "偏高",
+      "notes": "明显偏移，消化内科肝硬化病例"
+    },
+    {
+      "drg_code": "AK19",
+      "drg_name": "肝脏恶性肿瘤",
+      "standard_rw": 1.48,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 1.554,
+      "hospital_std": 0.26,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AL11",
+      "drg_name": "剖宫产",
+      "standard_rw": 0.88,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.924,
+      "hospital_std": 0.12,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AL13",
+      "drg_name": "阴道分娩",
+      "standard_rw": 0.45,
+      "shift_type": "negative",
+      "shift_percentage": -10,
+      "hospital_mean": 0.405,
+      "hospital_std": 0.06,
+      "shift_direction": "偏低",
+      "notes": "负向偏移"
+    },
+    {
+      "drg_code": "AL15",
+      "drg_name": "异位妊娠",
+      "standard_rw": 0.72,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.756,
+      "hospital_std": 0.11,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AM11",
+      "drg_name": "新生儿呼吸窘迫综合征",
+      "standard_rw": 1.05,
+      "shift_type": "obvious_positive",
+      "shift_percentage": 15,
+      "hospital_mean": 1.2075,
+      "hospital_std": 0.19,
+      "shift_direction": "偏高",
+      "notes": "明显偏移，新生儿科重点关注"
+    },
+    {
+      "drg_code": "AM15",
+      "drg_name": "早产儿",
+      "standard_rw": 1.35,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 1.4175,
+      "hospital_std": 0.24,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AN11",
+      "drg_name": "贫血",
+      "standard_rw": 0.52,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.546,
+      "hospital_std": 0.08,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AN19",
+      "drg_name": "血液恶性肿瘤",
+      "standard_rw": 1.55,
+      "shift_type": "obvious_positive",
+      "shift_percentage": 15,
+      "hospital_mean": 1.7825,
+      "hospital_std": 0.30,
+      "shift_direction": "偏高",
+      "notes": "明显偏移，血液科肿瘤病例高套风险"
+    },
+    {
+      "drg_code": "AO11",
+      "drg_name": "细菌性感染",
+      "standard_rw": 0.78,
+      "shift_type": "slight_positive",
+      "shift_percentage": 5,
+      "hospital_mean": 0.819,
+      "hospital_std": 0.12,
+      "shift_direction": "偏高",
+      "notes": "轻微偏移"
+    },
+    {
+      "drg_code": "AO15",
+      "drg_name": "结核病",
+      "standard_rw": 0.95,
+      "shift_type": "negative",
+      "shift_percentage": -10,
+      "hospital_mean": 0.855,
+      "hospital_std": 0.14,
+      "shift_direction": "偏低",
+      "notes": "负向偏移"
+    }
+  ],
+  "shift_type_summary": {
+    "slight_positive": {
+      "description": "轻微正向偏移",
+      "shift_percentage": 5,
+      "count": 22
+    },
+    "obvious_positive": {
+      "description": "明显正向偏移",
+      "shift_percentage": 15,
+      "count": 10
+    },
+    "negative": {
+      "description": "负向偏移",
+      "shift_percentage": -10,
+      "count": 10
+    }
+  }
+}

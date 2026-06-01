@@ -1,0 +1,184 @@
+{
+  "departments": [
+    {
+      "dept_code": "D001",
+      "dept_name": "心内科",
+      "dept_type": "内科",
+      "ward": "内科楼5楼"
+    },
+    {
+      "dept_code": "D002",
+      "dept_name": "呼吸科",
+      "dept_type": "内科",
+      "ward": "内科楼6楼"
+    },
+    {
+      "dept_code": "D003",
+      "dept_name": "消化科",
+      "dept_type": "内科",
+      "ward": "内科楼7楼"
+    },
+    {
+      "dept_code": "D004",
+      "dept_name": "神经内科",
+      "dept_type": "内科",
+      "ward": "内科楼8楼"
+    },
+    {
+      "dept_code": "D005",
+      "dept_name": "内分泌科",
+      "dept_type": "内科",
+      "ward": "内科楼9楼"
+    },
+    {
+      "dept_code": "D006",
+      "dept_name": "肾内科",
+      "dept_type": "内科",
+      "ward": "内科楼10楼"
+    },
+    {
+      "dept_code": "D007",
+      "dept_name": "血液科",
+      "dept_type": "内科",
+      "ward": "内科楼11楼"
+    },
+    {
+      "dept_code": "D008",
+      "dept_name": "风湿免疫科",
+      "dept_type": "内科",
+      "ward": "内科楼12楼"
+    },
+    {
+      "dept_code": "D009",
+      "dept_name": "感染科",
+      "dept_type": "内科",
+      "ward": "内科楼13楼"
+    },
+    {
+      "dept_code": "D010",
+      "dept_name": "普外科",
+      "dept_type": "外科",
+      "ward": "外科楼3楼"
+    },
+    {
+      "dept_code": "D011",
+      "dept_name": "骨科",
+      "dept_type": "外科",
+      "ward": "外科楼4楼"
+    },
+    {
+      "dept_code": "D012",
+      "dept_name": "神经外科",
+      "dept_type": "外科",
+      "ward": "外科楼5楼"
+    },
+    {
+      "dept_code": "D013",
+      "dept_name": "泌尿外科",
+      "dept_type": "外科",
+      "ward": "外科楼6楼"
+    },
+    {
+      "dept_code": "D014",
+      "dept_name": "胸外科",
+      "dept_type": "外科",
+      "ward": "外科楼7楼"
+    },
+    {
+      "dept_code": "D015",
+      "dept_name": "心外科",
+      "dept_type": "外科",
+      "ward": "外科楼8楼"
+    },
+    {
+      "dept_code": "D016",
+      "dept_name": "妇科",
+      "dept_type": "妇产科",
+      "ward": "妇儿楼3楼"
+    },
+    {
+      "dept_code": "D017",
+      "dept_name": "产科",
+      "dept_type": "妇产科",
+      "ward": "妇儿楼4楼"
+    },
+    {
+      "dept_code": "D018",
+      "dept_name": "儿科",
+      "dept_type": "儿科",
+      "ward": "妇儿楼5-6楼"
+    },
+    {
+      "dept_code": "D019",
+      "dept_name": "新生儿科",
+      "dept_type": "儿科",
+      "ward": "妇儿楼7楼"
+    },
+    {
+      "dept_code": "D020",
+      "dept_name": "眼科",
+      "dept_type": "五官科",
+      "ward": "五官楼2楼"
+    },
+    {
+      "dept_code": "D021",
+      "dept_name": "耳鼻喉科",
+      "dept_type": "五官科",
+      "ward": "五官楼3楼"
+    },
+    {
+      "dept_code": "D022",
+      "dept_name": "口腔科",
+      "dept_type": "五官科",
+      "ward": "五官楼4楼"
+    },
+    {
+      "dept_code": "D023",
+      "dept_name": "皮肤科",
+      "dept_type": "皮肤科",
+      "ward": "门诊楼3楼"
+    },
+    {
+      "dept_code": "D024",
+      "dept_name": "康复医学科",
+      "dept_type": "康复科",
+      "ward": "康复楼1-2楼"
+    },
+    {
+      "dept_code": "D025",
+      "dept_name": "ICU",
+      "dept_type": "重症医学科",
+      "ward": "外科楼2楼"
+    },
+    {
+      "dept_code": "D026",
+      "dept_name": "急诊科",
+      "dept_type": "急诊",
+      "ward": "急诊楼1-2楼"
+    },
+    {
+      "dept_code": "D027",
+      "dept_name": "麻醉科",
+      "dept_type": "手术科室",
+      "ward": "外科楼1楼"
+    },
+    {
+      "dept_code": "D028",
+      "dept_name": "肿瘤科",
+      "dept_type": "内科",
+      "ward": "内科楼14楼"
+    },
+    {
+      "dept_code": "D029",
+      "dept_name": "放射科",
+      "dept_type": "医技科室",
+      "ward": "医技楼1楼"
+    },
+    {
+      "dept_code": "D030",
+      "dept_name": "检验科",
+      "dept_type": "医技科室",
+      "ward": "医技楼2楼"
+    }
+  ]
+}

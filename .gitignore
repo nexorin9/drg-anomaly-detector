@@ -1,0 +1,36 @@
+# Environment
+.env
+venv/
+.venv/
+node_modules/
+
+# Build outputs
+target/
+dist/
+build/
+coverage/
+
+# Next.js
+.next/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Project specific
+data/*.log
+logs/
+*.log
+*.tmp
+*.temp
+score.json
+
+# Data (keep example data, remove runtime)
+# data/mock_cases_*.jsonl
+# data/sample_report.csv
